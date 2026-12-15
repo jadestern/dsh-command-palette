@@ -1,6 +1,6 @@
 {
   "name": "dsh-command-palette",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Ctrl+K quick-switch palette for the DSH Web GUI: sessions by completion order, pages, and actions.",
   "type": "module",

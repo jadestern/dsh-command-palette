@@ -167,7 +167,7 @@ const render = () => registered[0].component()
 // ---- run -----------------------------------------------------------------
 new Function(source)()
 assert.ok(captured, 'bundle registered a factory')
-assert.equal(captured.id, '@local/dsh-command-palette')
+assert.equal(captured.id, 'dsh-command-palette')
 
 const plugin = captured.factory(requireImpl)
 plugin.apply(ctx)

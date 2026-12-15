@@ -12,7 +12,7 @@
  * then the sessions still running, most recently active first.
  */
 window.__ModuleLoader__.load({
-  id: '@local/dsh-command-palette',
+  id: 'dsh-command-palette',
   factory(require) {
     const React = require('react')
     const h = React.createElement

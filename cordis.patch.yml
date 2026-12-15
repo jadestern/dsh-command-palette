@@ -5,4 +5,4 @@
 # half installs the Ctrl+K listener and one `shell.overlay` entry.
 - insert:
     - id: command-palette
-      name: '@local/dsh-command-palette'
+      name: 'dsh-command-palette'
