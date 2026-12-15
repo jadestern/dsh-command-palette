@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Command Palette",
+    "description": "Ctrl+K로 세션, 설정 페이지, 빠른 액션을 즉시 전환하는 커맨드 팔레트입니다."
+  }
+}

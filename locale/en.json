@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Command Palette",
+    "description": "Ctrl+K quick-switch palette for the DSH Web GUI: sessions by completion order, pages, and actions."
+  }
+}

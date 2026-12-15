@@ -1,0 +1,34 @@
+{
+  "name": "dsh-command-palette",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Ctrl+K quick-switch palette for the DSH Web GUI: sessions by completion order, pages, and actions.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.ko.md"
+  ],
+  "scripts": {
+    "test": "node --test test/smoke.mjs"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

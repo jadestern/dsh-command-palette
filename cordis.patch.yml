@@ -1,0 +1,8 @@
+# Command palette bundle layer.
+#
+# The row only mounts the inert Host half; the browser half is discovered from
+# package.json#dsh.client and served by the client module system. The browser
+# half installs the Ctrl+K listener and one `shell.overlay` entry.
+- insert:
+    - id: command-palette
+      name: '@local/dsh-command-palette'
